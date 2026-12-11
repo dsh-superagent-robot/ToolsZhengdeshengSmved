@@ -1,0 +1,42 @@
+{
+  "project": "ToolsZhengdeshengSmved",
+  "bundleId": "com.prints.invoice.wave",
+  "displayName": "无线打印与扫描助手",
+  "bundleName": "PrintLink",
+  "version": "1.0.0",
+  "build": "1",
+  "minimumOSVersion": "16.0",
+  "debugDeviceFamily": [
+    1
+  ],
+  "releaseDeviceFamily": [
+    1
+  ],
+  "releaseBundleId": "com.prints.invoice.wave",
+  "supportedOrientations": [
+    "UIInterfaceOrientationPortrait"
+  ],
+  "usageDescriptions": {
+    "NSCameraUsageDescription": "用于拍摄照片或错题，以便打印或转换为 PDF",
+    "NSMicrophoneUsageDescription": "用于拍摄照片时录制环境声音",
+    "NSPhotoLibraryUsageDescription": "用于选择照片或错题，以便打印或转换为 PDF"
+  },
+  "documentTypes": [
+    {
+      "CFBundleTypeName": "文件",
+      "CFBundleTypeRole": "Viewer",
+      "LSHandlerRank": "Alternate",
+      "LSItemContentTypes": [
+        "public.data"
+      ],
+      "LSSupportsOpeningDocumentsInPlace": true
+    }
+  ],
+  "appIconName": "AppIcon",
+  "debugApp": "DerivedData/Build/Products/Debug-iphonesimulator/ToolsZhengdeshengSmved.app",
+  "releaseApp": "DerivedData/Build/Products/Release-iphonesimulator/ToolsZhengdeshengSmved.app",
+  "embeddedExtensions": [],
+  "simulator": "iPhone 16 / iOS 18.0 (PLW-Verification)",
+  "xcode": "Xcode 27.1 / Build version 27A9275",
+  "verificationDeviceUDID": "D3ABDA4C-4DC5-4348-A413-CA5E56F59E01"
+}

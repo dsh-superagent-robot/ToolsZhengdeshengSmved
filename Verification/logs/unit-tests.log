@@ -1,0 +1,79 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project ToolsZhengdeshengSmved.xcodeproj -scheme ToolsZhengdeshengSmved -sdk iphonesimulator -destination "platform=iOS Simulator,id=D3ABDA4C-4DC5-4348-A413-CA5E56F59E01" -derivedDataPath ./DerivedData -resultBundlePath TestResults-unit.xcresult test-without-building "-only-testing:ToolsZhengdeshengSmvedTests" CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator27.1
+
+Writing result bundle at path:
+	/Users/bioc/rea-factory-workflow/projects/ToolsZhengdeshengSmved/TestResults-unit.xcresult
+
+2026-12-11 20:51:07.715 xcodebuild[49787:1405377] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 20:51:11.199913+0800 ToolsZhengdeshengSmved[49823:1405924] [Default] Error enumerating unfinished transactions for first transaction listener: Error Domain=ASDErrorDomain Code=509 "No active account" UserInfo={NSLocalizedDescription=No active account}
+2026-12-11 20:51:11.200784+0800 ToolsZhengdeshengSmved[49823:1405923] [Default] Error enumerating all current transactions: Error Domain=ASDErrorDomain Code=509 "No active account" UserInfo={NSLocalizedDescription=No active account}
+Test Suite 'All tests' started at 2026-12-11 20:51:11.279.
+Test Suite 'ToolsZhengdeshengSmvedTests.xctest' started at 2026-12-11 20:51:11.279.
+Test Suite 'PLWCoreTests' started at 2026-12-11 20:51:11.279.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testChangeRulesAppendDedupeRenameAndDelete]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testChangeRulesAppendDedupeRenameAndDelete]' passed (0.003 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testDisplayNameTypeAndTimestamp]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testDisplayNameTypeAndTimestamp]' passed (0.006 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testFileStorageCommitConflictAndReload]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testFileStorageCommitConflictAndReload]' passed (0.002 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testImageToPDFConversion]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testImageToPDFConversion]' passed (0.025 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testImportSupportsPDFTXTAndImage]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testImportSupportsPDFTXTAndImage]' passed (0.088 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testRecordLimit]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testRecordLimit]' passed (0.007 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testSizeFormattingMatchesRequirementSamples]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testSizeFormattingMatchesRequirementSamples]' passed (0.001 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testTransparentPNGToPDFConversion]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testTransparentPNGToPDFConversion]' passed (0.058 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testTXTToPDFConversionProducesMatchingPageImages]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testTXTToPDFConversionProducesMatchingPageImages]' passed (0.547 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testURLValidator]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testURLValidator]' passed (0.001 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testWebPageToPDFRenderer]' started.
+2026-12-11 20:51:12.141948+0800 ToolsZhengdeshengSmved[49823:1405921] [default] Failed to resolve host network app id to config: bundleID: com.apple.WebKit.Networking instance ID: Optional([_EXExtensionInstanceIdentifier: 544B1951-3C3B-4861-B052-0EAE36404CF8])
+WEBPDF bytes=42136 pages=1 text=该域名仅⽤于⽂档示例，⽆需获得许可。这并⾮
+⼀项服务，请勿将其⽤于测试和监控⽬的。
+This domain is for use in documentation examples
+without needing permission. This is not a service;
+avoid relying on it for testing and monitoring
+purposes.
+ﻫ
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testWebPageToPDFRenderer]' passed (1.537 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testWorkspacePersistRenameDelete]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWCoreTests testWorkspacePersistRenameDelete]' passed (0.007 seconds).
+Test Suite 'PLWCoreTests' passed at 2026-12-11 20:51:13.564.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 2.282 (2.284) seconds
+Test Suite 'PLWGateTests' started at 2026-12-11 20:51:13.564.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWGateTests testGatePresentsPaywallAndContinuation]' started.
+2026-12-11 20:51:13.566983+0800 ToolsZhengdeshengSmved[49823:1405923] [Default] Error enumerating all current transactions: Error Domain=ASDErrorDomain Code=509 "No active account" UserInfo={NSLocalizedDescription=No active account}
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWGateTests testGatePresentsPaywallAndContinuation]' passed (1.102 seconds).
+Test Suite 'PLWGateTests' passed at 2026-12-11 20:51:14.666.
+	 Executed 1 test, with 0 failures (0 unexpected) in 1.102 (1.102) seconds
+Test Suite 'PLWSubscriptionTests' started at 2026-12-11 20:51:14.666.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWSubscriptionTests testLocalStoreKitPurchaseRestoreAndEntitlement]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWSubscriptionTests testLocalStoreKitPurchaseRestoreAndEntitlement]' passed (0.638 seconds).
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWSubscriptionTests testSubscriptionPlansUseProjectMetadata]' started.
+Test Case '-[ToolsZhengdeshengSmvedTests.PLWSubscriptionTests testSubscriptionPlansUseProjectMetadata]' passed (0.001 seconds).
+Test Suite 'PLWSubscriptionTests' passed at 2026-12-11 20:51:15.306.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.639 (0.640) seconds
+Test Suite 'ToolsZhengdeshengSmvedTests.xctest' passed at 2026-12-11 20:51:15.306.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 4.023 (4.027) seconds
+Test Suite 'All tests' passed at 2026-12-11 20:51:15.307.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 4.023 (4.028) seconds
+2026-12-11 20:51:15.326 xcodebuild[49787:1405377] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 20:51:15.326 xcodebuild[49787:1405377] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 20:51:15.595 xcodebuild[49787:1405377] [MT] IDETestOperationsObserverDebug: 7.928 elapsed -- Testing started completed.
+2026-12-11 20:51:15.595 xcodebuild[49787:1405377] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-11 20:51:15.595 xcodebuild[49787:1405377] [MT] IDETestOperationsObserverDebug: 7.928 sec, +7.928 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/bioc/rea-factory-workflow/projects/ToolsZhengdeshengSmved/TestResults-unit.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

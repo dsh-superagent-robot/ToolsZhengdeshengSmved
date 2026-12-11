@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "status": "passed",
+  "app": "DerivedData/Build/Products/Debug-iphonesimulator/ToolsZhengdeshengSmved.app",
+  "mainBundleId": "com.prints.invoice.wave",
+  "expectedMainBundleId": "com.prints.invoice.wave",
+  "mainDeviceFamily": [
+    1
+  ],
+  "extensions": [],
+  "errors": []
+}

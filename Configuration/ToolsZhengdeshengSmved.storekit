@@ -1,0 +1,82 @@
+{
+  "identifier" : "F0B1C2D3-4E5F-6789-ABCD-EF0123456789",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "zh_CN",
+    "_storefront" : "DEU"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21000001",
+      "localizations" : [
+
+      ],
+      "name" : "PrintLink 会员",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "7.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6740000001",
+          "introductoryOffer" : {
+            "internalID" : "6741000001",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "localizations" : [
+            {
+              "description" : "解锁全部打印与转换功能",
+              "displayName" : "周会员",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "com.prints.invoice.wave.week.de",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "周会员",
+          "subscriptionGroupID" : "21000001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6740000002",
+          "localizations" : [
+            {
+              "description" : "解锁全部打印与转换功能",
+              "displayName" : "年会员",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "com.prints.invoice.wave.year.de",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "年会员",
+          "subscriptionGroupID" : "21000001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
