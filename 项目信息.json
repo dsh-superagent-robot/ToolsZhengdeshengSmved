@@ -1,0 +1,54 @@
+{
+  "app": {
+    "ad_position_id_list": [],
+    "app_customer_email": "",
+    "app_id": "6844851526",
+    "app_name": "无线打印与扫描助手",
+    "app_name_en": "PrintLink",
+    "design_md_name": "",
+    "developer": "zhengdesheng",
+    "family_id": "de",
+    "ip": "47.236.80.250",
+    "is_test": 1,
+    "is_topon_oversea": 1,
+    "is_upload_to_appstore": 0,
+    "latest_version": "1.0.0 (待同步)",
+    "privacy_url": "https://autochiptrade.com/wuxiandayinyusaomiaozhushou/privacy.html",
+    "requirement_name": "",
+    "requirements_path": "",
+    "sku": "com.prints.invoice.wave",
+    "subscription": 1,
+    "subscription_share_group": "group.com.sheng.de",
+    "topon_app_id": "",
+    "topon_app_key": "",
+    "topon_enable": 0,
+    "youmeng_key": "69ae80696f259537c772a71f"
+  },
+  "icon": {
+    "category": "工具,打印机",
+    "icon_name": "ToolsZhengdeshengSmved",
+    "icon_url": "http://121.41.113.67:8099/api/static/file/uploaded_icon/91c50b0d541eca3d38ca62b86c3f1f61_1796984661.jpg"
+  },
+  "subscriptions": [
+    {
+      "subscription_id": 3140,
+      "subscription_name": "Weekly Radiance",
+      "product_id": "com.prints.invoice.wave.week.de",
+      "price": "7.99",
+      "duration": "THREE_DAYS",
+      "is_onboarding": 0,
+      "is_default": 0,
+      "type": ""
+    },
+    {
+      "subscription_id": 3141,
+      "subscription_name": "Yearly Radiance",
+      "product_id": "com.prints.invoice.wave.year.de",
+      "price": "39.99",
+      "duration": "",
+      "is_onboarding": 0,
+      "is_default": 0,
+      "type": ""
+    }
+  ]
+}
