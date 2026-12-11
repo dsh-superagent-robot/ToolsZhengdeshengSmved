@@ -487,6 +487,50 @@
       "reason": "模拟器无可用打印机；已验证系统打印面板与选项展示，实际出纸需真机。"
     },
     {
+      "id": "photo-batch-print",
+      "kind": "output",
+      "requirement": "照片/错题批量打印弹层、计数、订阅门槛与系统打印",
+      "status": "unverified",
+      "evidence": [
+        "Verification/screenshots/09-photo-sheet.png",
+        "Verification/logs/ui-tests.log"
+      ],
+      "reason": "弹层与门槛路径已实现并由 UI 测试覆盖；未完成系统相册多选到批量打印面板的端到端自动化。"
+    },
+    {
+      "id": "web-print-e2e",
+      "kind": "output",
+      "requirement": "有效网址渲染 PDF 并进入系统打印面板",
+      "status": "unverified",
+      "evidence": [
+        "Verification/logs/unit-tests.log",
+        "Verification/screenshots/11-web-invalid-toast.png"
+      ],
+      "reason": "网页渲染器与非法网址提示已测试；有效网址到打印面板的完整 UI 链路未自动化。"
+    },
+    {
+      "id": "subscription-purchase-ui",
+      "kind": "output",
+      "requirement": "订阅中心点击继续/恢复购买并完成系统支付",
+      "status": "unverified",
+      "evidence": [
+        "Verification/logs/unit-tests.log",
+        "Verification/screenshots/06-subscription.png"
+      ],
+      "reason": "StoreKit 本地购买/恢复已通过单元测试；系统支付表单需沙盒账号，未在 UI 自动化中完成。"
+    },
+    {
+      "id": "share-app",
+      "kind": "output",
+      "requirement": "设置分享应用调起系统分享面板并投递名称/商店链接/图标",
+      "status": "unverified",
+      "evidence": [
+        "Sources/Presentation/PLWSettingsScreen.swift",
+        "Sources/Persistence/PLWShareService.swift"
+      ],
+      "reason": "入口与桥接已实现；未自动化点击系统分享面板中的应用项目。"
+    },
+    {
       "id": "privacy-remote-url",
       "kind": "output",
       "requirement": "使用项目方提供的隐私政策地址",
